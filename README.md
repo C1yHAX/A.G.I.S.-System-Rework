@@ -13,6 +13,8 @@
 
 **[Features](#features) · [Requirements](#requirements) · [Install](#installation) · [Credits](#credits) · [Deutsch](#deutsch)**
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/H5P82DEXYH)
+
 </div>
 
 ---
